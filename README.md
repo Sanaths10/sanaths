@@ -8,4 +8,4 @@ sdn-itms/
   ├─ dashboard/      # Streamlit UI
   ├─ infra/          # docker-compose, k8s manifests
   ├─ docs/           # architecture diagram, SRS
-  └─ README.md
+  └─ README.d
